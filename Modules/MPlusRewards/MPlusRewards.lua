@@ -563,9 +563,15 @@ function Module:OnEnable()
 
     if not self.eventFrame then
         self.eventFrame = CreateFrame("Frame")
-        self.eventFrame:RegisterEvent("PLAYER_ENTERING_WORLD")
-        self.eventFrame:SetScript("OnEvent", function()
-            Module:InstallPVEHooks()
+        self.eventFrame:RegisterEvent("PLAYER_ENTERING_WORLD")        
+        self.eventFrame:RegisterEvent("PLAYER_UPDATE_RESTING")
+        self.eventFrame:RegisterEvent("CHALLENGE_MODE_COMPLETED")
+        self.eventFrame:RegisterEvent("BAG_UPDATE")
+        self.eventFrame:SetScript("OnEvent", function(_, event, ...)
+            if event == "PLAYER_ENTERING_WORLD" then
+                Module:InstallPVEHooks()
+            end
+            
             Module:Refresh()
         end)
     end
