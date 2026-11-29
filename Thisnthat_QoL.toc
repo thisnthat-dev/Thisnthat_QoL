@@ -1,8 +1,8 @@
-## Interface: 120007, 120100
+## Interface: 120105, 120107, 16001
 ## Title: Thisnthat QoL
 ## Notes: Modular quality-of-life addon with integrated options.
 ## Author: Thisnthat
-## Version: 1.3.10
+## Version: 1.3.11
 ## SavedVariables: ThisnthatDB
 ## OptionalDeps: Thisnthat_SharedMedia, Thisnthat_Databrokers, Thisnthat_KickAssist, ElvUI, EllesmereUIResourceBars, LibSharedMedia-3.0, LibDataBroker-1.1, Ace3, Blizzard_UIDropDownMenu
 
